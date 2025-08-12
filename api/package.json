@@ -1,0 +1,11 @@
+{
+  "name": "cloudguardian-api",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "azure-functions-core-tools": "^4.0.0"
+  },
+  "scripts": {
+    "start": "func start"
+  }
+}
